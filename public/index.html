@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>inm320-frontend-frameworks-arooshaahmad</title>
+
+    <link rel="stylesheet" href="/assets/css/style.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+
+<body>
+    <!-- side bar -->
+    <div class="container-fluid">
+        <div class="row">
+            <nav class="col-2 d-flex flex-column flex-shrink-0 p-3 text-bg-dark">
+                <section>
+                    <img src="/assets/images/logo.png"/>
+                    <h1>Dashboard Kit</h1>
+                </section>
+                <ul class="nav flex-column">
+                    <li class="nav-item">
+                        <a aria-current="page"><i class="fa-solid fa-chart-pie"></i>Overview</a>
+                    </li>
+                    <li class="nav-item">
+                       <a><i class="fa-solid fa-ticket"></i>Ticket</a>
+                    </li>
+                    <li class="nav-item">
+                        <a><i class="fa-solid fa-lightbulb"></i>Ideas</a>
+                    </li>
+                    <li class="nav-item">
+                       <a><i class="fa-solid fa-users"></i>Contacts</a>
+                    </li>
+                    <li class="nav-item">
+                        <a><i class="fa-solid fa-user-tie"></i>Agent</a>
+                    </li>
+                    <li class="nav-item">
+                        <a><i class="fa-solid fa-book"></i>Articles</a>
+                    </li>
+                    <li class="nav-item">
+                       <a><i class="fa-solid fa-gear"></i>Settings</a>
+                    </li>
+                    <li class="nav-item">
+                        <a><i class="fa-solid fa-ribbon"></i>Subscription</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Top Nav -->
+            <section class="col">
+                <header>
+                    <nav class="d-flex justify-content-between">
+                        <h2>Overview</h2>
+                        <ul class="nav">
+                            <li class="nav-item">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </li>
+                            <li class="nav-item">
+                                <i class="fa-solid fa-bell"></i>
+                            </li>
+                            <li class="nav-item">
+                                <a>Jones Ferndiand</a>
+                            </li>
+                            <li class="nav-item">
+                                <img src="/assets/images/photo.png"/>
+                            </li>
+                        </ul>
+                    </nav>
+                </header>
+
+                <main>
+                    <div class="row g-1 text-center">
+                        <div class="col-3 card">
+                            <p>Unresolved</p>
+                            <h3>60</h3>
+                        </div>
+                        <div class="col-3 card">
+                            <p>Overdue</p>
+                            <h3>16</h3>
+                        </div>
+                        <div class="col-3 card">
+                            <p>Open</p>
+                            <h3>43</h3>
+                        </div>
+                        <div class="col-3 card">
+                            <p>On Hold</p>
+                            <h3>64</h3>
+                        </div>
+                    </div>
+                    <div class="row mb-4">
+                        <section class="col">
+                            <h4>Today's Trends</h4>
+                            <div class="d-flex justify-content-between">
+                                <p>as of day 25 May 2019, 9:41pm</p>
+                                <div class="d-flex">
+                                    <div class="d-flex">
+                                        <div class="d-flex">
+                                            <img src="/assets/images/divider.svg">
+                                            <p>Today</p>
+                                        </div>
+                                        <div class="d-flex">
+                                            <img src="/assets/images/divider copy.svg">
+                                            <p>Yesterday</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <img src="/assets/images/full graph.png">
+                        </section>
+                         <div class="col g-1 text-center h-100 card">
+                          <ul class="list-group list-group-flush">
+                                        <li class="list-group-item d-flex justify-content-between align-items-center flex-column">
+                                            <p>Resolved</p>
+                                            <p>449</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center flex-column">
+                                            <p>Recieved</p>
+                                            <p>426</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center flex-column">
+                                            <p>Average first response time</p>
+                                            <p>33m</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center flex-column">
+                                            <p>Average response time</p>
+                                            <p>3h 8m</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center flex-column">
+                                            <p>Resolution within SLA</p>
+                                            <p>94%</p>
+                                        </li>
+                                    </ul>
+                        </div>
+                    </div>
+
+                    <section class="row">
+                        <div class="col-lg-6 col-12 mb-4">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-center mb-3">
+                                        <div>
+                                            <h6 class="card-title fw-bold">Unresolved Tickets</h6>
+                                            <p class="card-subtitle text-muted small">Group Support</p>
+                                        </div>
+                                        <a href="#" class="btn btn-link text-primary text-decoration-none">View
+                                            details</a>
+                                    </div>
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            <p>Waiting on Feature Request</p>
+                                            <p>4832</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            <p>Awaiting Customer Response</p>
+                                            <p>1005</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            <p>Awaiting Developer Fix</p>
+                                            <p>914</p>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            <p>Pending</p>
+                                            <p>281</p>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 col-12 mb-4">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-center mb-3">
+                                        <div>
+                                            <h6 class="card-title fw-bold">Tasks</h6>
+                                            <p class="card-subtitle text-muted small">Today</p>
+                                        </div>
+                                        <a href="#" class="btn btn-link text-primary text-decoration-none">View
+                                            details</a>
+                                    </div>
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            <span class="text-muted">Create new Task</span>
+                                            <i class="fa-solid fa-circle-plus text-secondary"></i>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            <div>
+                                                <input class="form-check-input me-2" type="checkbox" id="action1">
+                                                <label class="form-check-label" for="action1">Finish ticket
+                                                    update</label>
+                                            </div>
+                                            <span class="bg bg-warning text-white">URGENT</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            <div>
+                                                <input class="form-check-input me-2" type="checkbox" id="action2">
+                                                <label class="form-check-label" for="action2">Create new ticket exampling</label>
+                                            </div>
+                                            <span class="bg bg-success text-white">NEW</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            <div>
+                                                <input class="form-check-input me-2" type="checkbox" id="action3">
+                                                <label class="form-check-label" for="action3">Update ticket report</label>
+                                            </div>
+                                            <span class="bg bg-secondary text-white">DEFAULT</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+               </section>
+            </main>
+        </section>
+    </div>
+    </div>
+
+    <!-- Script -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/56198e1c51.js" crossorigin="anonymous"></script>
+</body>
+
+</html>
